@@ -29,7 +29,7 @@ struct HKCategorySampleTests {
         }
     }
 
-    
+    @available(iOS 17.0, *)
     func createObservationFrom(
         type categoryType: HKCategoryTypeIdentifier,
         value: Int,
@@ -58,6 +58,7 @@ struct HKCategorySampleTests {
 
     
     @Test
+    @available(iOS 17.0, *)
     func cervicalMucusQuality() throws {
         let values: [HKCategoryValueCervicalMucusQuality] = [.dry, .sticky, .creamy, .watery, .eggWhite]
         for value in values {
@@ -74,6 +75,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func menstrualFlow() throws {
         let values: [HKCategoryValueMenstrualFlow] = [.unspecified, .light, .medium, .heavy, .none]
         for value in values {
@@ -91,6 +93,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func ovulationTestResult() throws {
         let values: [HKCategoryValueOvulationTestResult] = [.negative, .indeterminate, .luteinizingHormoneSurge, .estrogenSurge]
         for value in values {
@@ -107,6 +110,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func contraceptive() throws {
         let values: [HKCategoryValueContraceptive] = [.unspecified, .implant, .injection, .intrauterineDevice, .intravaginalRing, .oral, .patch]
         for value in values {
@@ -123,6 +127,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func sleepAnalysis() throws {
         let values: [HKCategoryValueSleepAnalysis] = [.inBed, .asleepUnspecified, .awake, .asleepCore, .asleepDeep, .asleepREM]
         for value in values {
@@ -139,6 +144,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func appetiteChanges() throws {
         let values: [HKCategoryValueAppetiteChanges] = [.unspecified, .noChange, .decreased, .increased]
         for value in values {
@@ -155,6 +161,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func environmentalAudioExposureEvent() throws {
         let observation = try createObservationFrom(
             type: .environmentalAudioExposureEvent,
@@ -168,6 +175,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func headphoneAudioExposureEvent() throws {
         let observation = try createObservationFrom(
             type: .headphoneAudioExposureEvent,
@@ -181,6 +189,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func lowCardioFitnessEvent() throws {
         let observation = try createObservationFrom(
             type: .lowCardioFitnessEvent,
@@ -194,6 +203,7 @@ struct HKCategorySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func lowCardioFitnessEventWithMetadata() throws {
         let observation = try createObservationFrom(
             type: .lowCardioFitnessEvent,
@@ -225,6 +235,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func appleWalkingSteadinessEvent() throws {
         let values: [HKCategoryValueAppleWalkingSteadinessEvent] = [.initialLow, .initialVeryLow, .repeatLow, .repeatVeryLow]
         for value in values {
@@ -241,6 +252,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func appleWalkingSteadinessClassification() throws {
         let okClassification = try HKAppleWalkingSteadinessClassification(
             rawValue: HKAppleWalkingSteadinessClassification.ok.rawValue
@@ -262,6 +274,7 @@ struct HKCategorySampleTests {
         (HKCategoryTypeIdentifier.lowHeartRateEvent, "Low Heart Rate Event"),
         (HKCategoryTypeIdentifier.highHeartRateEvent, "High Heart Rate Event")
     ])
+    @available(iOS 17.0, *)
     func lowHeartRateEvent(category: HKCategoryTypeIdentifier, displayTitle: String) throws {
         let observation = try createObservationFrom(
             type: category,
@@ -298,6 +311,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func pregnancyTestResult() throws {
         let values: [HKCategoryValuePregnancyTestResult] = [.negative, .positive, .indeterminate]
         for value in values {
@@ -314,6 +328,7 @@ struct HKCategorySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func pregnancy() throws {
         let observation = try createObservationFrom(
             type: .pregnancy,
@@ -327,6 +342,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func progesteroneTestResult() throws {
         let values: [HKCategoryValueProgesteroneTestResult] = [.indeterminate, .positive, .negative]
         for value in values {
@@ -343,6 +359,7 @@ struct HKCategorySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func sexualActivityNoMetadata() throws {
         let observation = try createObservationFrom(
             type: .sexualActivity,
@@ -357,6 +374,7 @@ struct HKCategorySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func sexualActivityWithMetadata1() throws {
         let observation = try createObservationFrom(
             type: .sexualActivity,
@@ -375,6 +393,7 @@ struct HKCategorySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func sexualActivityWithMetadata2() throws {
         let observation = try createObservationFrom(
             type: .sexualActivity,
@@ -393,6 +412,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func appleStandHour() throws {
         let values: [HKCategoryValueAppleStandHour] = [.stood, .idle]
         for value in values {
@@ -409,6 +429,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func intermenstrualBleeding() throws {
         let observation = try createObservationFrom(
             type: .intermenstrualBleeding,
@@ -422,6 +443,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func infrequentMenstrualCycles() throws {
         let observation = try createObservationFrom(
             type: .infrequentMenstrualCycles,
@@ -435,6 +457,7 @@ struct HKCategorySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func irregularHeartRhythmEvent() throws {
         let observation = try createObservationFrom(
             type: .irregularHeartRhythmEvent,
@@ -448,6 +471,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func irregularMenstrualCycles() throws {
         let observation = try createObservationFrom(
             type: .irregularMenstrualCycles,
@@ -461,6 +485,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func persistentIntermenstrualBleeding() throws {
         let observation = try createObservationFrom(
             type: .persistentIntermenstrualBleeding,
@@ -474,6 +499,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func prolongedMenstrualPeriods() throws {
         let observation = try createObservationFrom(
             type: .prolongedMenstrualPeriods,
@@ -487,6 +513,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func lactation() throws {
         let observation = try createObservationFrom(
             type: .lactation,
@@ -500,6 +527,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func handwashingEvent() throws {
         let observation = try createObservationFrom(
             type: .handwashingEvent,
@@ -513,6 +541,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func toothbrushingEvent() throws {
         let observation = try createObservationFrom(
             type: .toothbrushingEvent,
@@ -526,6 +555,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func mindfulSession() throws {
         let observation = try createObservationFrom(
             type: .mindfulSession,
@@ -542,6 +572,7 @@ struct HKCategorySampleTests {
     // MARK: Symptom Tests
 
 
+    @available(iOS 17.0, *)
     func testSymptoms(type: HKCategoryTypeIdentifier, display: String) throws {
         let values: [HKCategoryValueSeverity] = [.moderate, .unspecified, .notPresent, .severe, .mild]
         for value in values {
@@ -558,116 +589,139 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func abdominalCramps() throws {
         try testSymptoms(type: .abdominalCramps, display: "Abdominal Cramps")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func acne() throws {
         try testSymptoms(type: .acne, display: "Acne")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func bladderIncontinence() throws {
         try testSymptoms(type: .bladderIncontinence, display: "Bladder Incontinence")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func bloating() throws {
         try testSymptoms(type: .bloating, display: "Bloating")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func breastPain() throws {
         try testSymptoms(type: .breastPain, display: "Breast Pain")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func chestTightnessOrPain() throws {
         try testSymptoms(type: .chestTightnessOrPain, display: "Chest Tightness Or Pain")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func chills() throws {
         try testSymptoms(type: .chills, display: "Chills")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func constipation() throws {
         try testSymptoms(type: .constipation, display: "Constipation")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func coughing() throws {
         try testSymptoms(type: .coughing, display: "Coughing")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func dizziness() throws {
         try testSymptoms(type: .dizziness, display: "Dizziness")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func drySkin() throws {
         try testSymptoms(type: .drySkin, display: "Dry Skin")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func fainting() throws {
         try testSymptoms(type: .fainting, display: "Fainting")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func fever() throws {
         try testSymptoms(type: .fever, display: "Fever")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func generalizedBodyAche() throws {
         try testSymptoms(type: .generalizedBodyAche, display: "Generalized Body Ache")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func hairLoss() throws {
         try testSymptoms(type: .hairLoss, display: "Hair Loss")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func headache() throws {
         try testSymptoms(type: .headache, display: "Headache")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func heartburn() throws {
         try testSymptoms(type: .heartburn, display: "Heartburn")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func hotFlashes() throws {
         try testSymptoms(type: .hotFlashes, display: "Hot Flashes")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func lossOfSmell() throws {
         try testSymptoms(type: .lossOfSmell, display: "Loss Of Smell")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func lossOfTaste() throws {
         try testSymptoms(type: .lossOfTaste, display: "Loss Of Taste")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func lowerBackPain() throws {
         try testSymptoms(type: .lowerBackPain, display: "Lower Back Pain")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func memoryLapse() throws {
         try testSymptoms(type: .memoryLapse, display: "Memory Lapse")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func moodChanges() throws {
         let values: [HKCategoryValuePresence] = [.notPresent, .present]
         for value in values {
@@ -684,6 +738,7 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func sleepChanges() throws {
         let values: [HKCategoryValuePresence] = [.notPresent, .present]
         for value in values {
@@ -720,61 +775,73 @@ struct HKCategorySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func nausea() throws {
         try testSymptoms(type: .nausea, display: "Nausea")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func nightSweats() throws {
         try testSymptoms(type: .nightSweats, display: "Night Sweats")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func pelvicPain() throws {
         try testSymptoms(type: .pelvicPain, display: "Pelvic Pain")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func rapidPoundingOrFlutteringHeartbeat() throws {
         try testSymptoms(type: .rapidPoundingOrFlutteringHeartbeat, display: "Rapid Pounding Or Fluttering Heartbeat")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func runnyNose() throws {
         try testSymptoms(type: .runnyNose, display: "Runny Nose")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func shortnessOfBreath() throws {
         try testSymptoms(type: .shortnessOfBreath, display: "Shortness Of Breath")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func sinusCongestion() throws {
         try testSymptoms(type: .sinusCongestion, display: "Sinus Congestion")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func skippedHeartbeat() throws {
         try testSymptoms(type: .skippedHeartbeat, display: "Skipped Heartbeat")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func soreThroat() throws {
         try testSymptoms(type: .soreThroat, display: "Sore Throat")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func vaginalDryness() throws {
         try testSymptoms(type: .vaginalDryness, display: "Vaginal Dryness")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func vomiting() throws {
         try testSymptoms(type: .vomiting, display: "Vomiting")
     }
 
     @Test
+    @available(iOS 17.0, *)
     func wheezing() throws {
         try testSymptoms(type: .wheezing, display: "Wheezing")
     }

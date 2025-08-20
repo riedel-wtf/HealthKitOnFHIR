@@ -66,6 +66,7 @@ public struct FHIRExtensionBuilder<Input>: FHIRExtensionBuilderProtocol, Sendabl
 }
 
 
+@available(iOS 16.0.0, *)
 extension FHIRExtensionBuilderProtocol {
     /// Applies the extension builder to an `Observation`.
     public func apply(to observation: Observation) throws where Input == Void {
@@ -94,6 +95,7 @@ extension FHIRExtensionBuilderProtocol {
 }
 
 
+@available(iOS 16.0.0, *)
 extension Observation {
     /// Applies a ``FHIRExtensionBuilder`` to the `Observation`.
     public func apply<Input>(_ builder: FHIRExtensionBuilder<Input>, input: Input) throws {

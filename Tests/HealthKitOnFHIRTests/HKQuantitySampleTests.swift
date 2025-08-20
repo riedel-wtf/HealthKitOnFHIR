@@ -32,6 +32,7 @@ struct HKQuantitySampleTests {
         }
     }
     
+    @available(iOS 17.0, *)
     func createObservationFrom(
         type quantityType: HKQuantityType,
         quantity: HKQuantity,
@@ -64,6 +65,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func bloodGlucose() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.bloodGlucose),
@@ -92,6 +94,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryBiotin() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryBiotin),
@@ -115,6 +118,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryCaffeine() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryCaffeine),
@@ -138,6 +142,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryCalcium() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryCalcium),
@@ -161,6 +166,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryCarbohydrates() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryCarbohydrates),
@@ -184,6 +190,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryChloride() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryChloride),
@@ -207,6 +214,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryCholesterol() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryCholesterol),
@@ -230,6 +238,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryChromium() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryChromium),
@@ -253,6 +262,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryCopper() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryCopper),
@@ -276,6 +286,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryFatMonounsaturated() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryFatMonounsaturated),
@@ -299,6 +310,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryFatPolyunsaturated() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryFatPolyunsaturated),
@@ -322,6 +334,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryFatSaturated() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryFatSaturated),
@@ -345,6 +358,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryFatTotal() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryFatTotal),
@@ -368,6 +382,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryFiber() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryFiber),
@@ -396,6 +411,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryFolate() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryFolate),
@@ -419,6 +435,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryIodine() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryIodine),
@@ -442,6 +459,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryIron() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryIron),
@@ -465,6 +483,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryMagnesium() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryMagnesium),
@@ -488,6 +507,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryManganese() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryManganese),
@@ -511,6 +531,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryMolybdenum() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryMolybdenum),
@@ -534,6 +555,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryPhosphorus() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryPhosphorus),
@@ -557,6 +579,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryPotassium() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryPotassium),
@@ -580,6 +603,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietarySodium() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietarySodium),
@@ -603,6 +627,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryNiacin() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryNiacin),
@@ -626,6 +651,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryPantothenicAcid() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryPantothenicAcid),
@@ -649,6 +675,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryProtein() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryProtein),
@@ -672,6 +699,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryRiboflavin() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryRiboflavin),
@@ -695,6 +723,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietarySelenium() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietarySelenium),
@@ -718,6 +747,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietarySugar() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietarySugar),
@@ -741,6 +771,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryThiamin() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryThiamin),
@@ -764,6 +795,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryVitaminA() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryVitaminA),
@@ -787,6 +819,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryVitaminB12() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryVitaminB12),
@@ -810,6 +843,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryVitaminB6() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryVitaminB6),
@@ -833,6 +867,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryVitaminC() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryVitaminC),
@@ -856,6 +891,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryVitaminD() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryVitaminD),
@@ -879,6 +915,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryVitaminE() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryVitaminE),
@@ -902,6 +939,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryVitaminK() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryVitaminK),
@@ -925,6 +963,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryWater() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryWater),
@@ -948,6 +987,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func dietaryZinc() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.dietaryZinc),
@@ -971,6 +1011,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func electrodermalActivity() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.electrodermalActivity),
@@ -994,6 +1035,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func forcedExpiratoryVolume1() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.forcedExpiratoryVolume1),
@@ -1022,6 +1064,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func forcedVitalCapacity() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.forcedVitalCapacity),
@@ -1050,6 +1093,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func inhalerUsage() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.inhalerUsage),
@@ -1071,6 +1115,7 @@ struct HKQuantitySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func stepCount() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.stepCount),
@@ -1097,6 +1142,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func flightsClimbed() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.flightsClimbed),
@@ -1123,6 +1169,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func heartRate() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.heartRate),
@@ -1151,6 +1198,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func restingHeartRate() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.restingHeartRate),
@@ -1179,6 +1227,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func walkingHeartRateAverage() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.walkingHeartRateAverage),
@@ -1202,6 +1251,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func walkingAsymmetryPercentage() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.walkingAsymmetryPercentage),
@@ -1225,6 +1275,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func walkingSpeed() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.walkingSpeed),
@@ -1248,6 +1299,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func heartRateVariabilitySDNN() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.heartRateVariabilitySDNN),
@@ -1276,6 +1328,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func oxygenSaturation() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.oxygenSaturation),
@@ -1304,6 +1357,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func peakExpiratoryFlowRate() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.peakExpiratoryFlowRate),
@@ -1332,6 +1386,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func peripheralPerfusionIndex() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.peripheralPerfusionIndex),
@@ -1360,6 +1415,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func pushCount() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.pushCount),
@@ -1387,6 +1443,7 @@ struct HKQuantitySampleTests {
     
     @available(iOS 17.0, macOS 14.0, watchOS 10.0, *)
     @Test
+    @available(iOS 17.0, *)
     func timeInDaylight() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.timeInDaylight),
@@ -1410,6 +1467,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func uvExposure() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.uvExposure),
@@ -1431,6 +1489,7 @@ struct HKQuantitySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func vo2Max() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.vo2Max),
@@ -1454,6 +1513,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func waistCircumference() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.waistCircumference),
@@ -1482,6 +1542,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func bodyTemperature() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.bodyTemperature),
@@ -1510,6 +1571,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func basalBodyTemperature() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.basalBodyTemperature),
@@ -1533,6 +1595,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func basalEnergyBurned() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.basalEnergyBurned),
@@ -1556,6 +1619,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func bloodAlcoholContent() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.bloodAlcoholContent),
@@ -1584,6 +1648,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func bodyFatPercentage() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.bodyFatPercentage),
@@ -1612,6 +1677,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func bodyMassIndex() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.bodyMassIndex),
@@ -1640,6 +1706,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func height() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.height),
@@ -1668,6 +1735,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func bodyMass() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.bodyMass),
@@ -1696,6 +1764,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func leanBodyMass() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.leanBodyMass),
@@ -1724,6 +1793,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func numberOfTimesFallen() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.numberOfTimesFallen),
@@ -1745,6 +1815,7 @@ struct HKQuantitySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func swimmingStrokeCount() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.swimmingStrokeCount),
@@ -1766,6 +1837,7 @@ struct HKQuantitySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func respiratoryRate() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.respiratoryRate),
@@ -1794,6 +1866,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func activeEnergyBurned() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.activeEnergyBurned),
@@ -1822,6 +1895,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func appleExerciseTime() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.appleExerciseTime),
@@ -1845,6 +1919,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func appleMoveTime() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.appleMoveTime),
@@ -1869,6 +1944,7 @@ struct HKQuantitySampleTests {
     
     @available(iOS 17.0, macOS 14.0, watchOS 10.0, *)
     @Test
+    @available(iOS 17.0, *)
     func applePhysicalEffort() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.physicalEffort),
@@ -1892,6 +1968,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func appleStandTime() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.appleStandTime),
@@ -1915,6 +1992,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func ppleWalkingSteadiness() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.appleWalkingSteadiness),
@@ -1938,6 +2016,7 @@ struct HKQuantitySampleTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func distanceCycling() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.distanceCycling),
@@ -1961,6 +2040,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func distanceDownhillSnowSports() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.distanceDownhillSnowSports),
@@ -1984,6 +2064,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func distanceSwimming() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.distanceSwimming),
@@ -2013,6 +2094,7 @@ struct HKQuantitySampleTests {
 
     
     @Test
+    @available(iOS 17.0, *)
     func distanceWalkingRunning() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.distanceWalkingRunning),
@@ -2036,6 +2118,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func distanceWheelchair() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.distanceWheelchair),
@@ -2059,6 +2142,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func environmentalAudioExposure() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.environmentalAudioExposure),
@@ -2082,6 +2166,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func headphoneAudioExposure() throws {
         let observation = try createObservationFrom(
             type: HKQuantityType(.headphoneAudioExposure),
@@ -2105,6 +2190,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func unsupportedTypeSample() throws {
         let quantitySample = HKQuantitySample(
             type: HKQuantityType(.nikeFuel),
@@ -2118,6 +2204,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func invalidComponent() throws {
         let nikeFuel = HKQuantitySample(
             type: HKQuantityType(.nikeFuel),
@@ -2138,6 +2225,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func unsupportedType() throws {
         #expect(throws: HealthKitOnFHIRError.self) {
             try HKVisionPrescription(
@@ -2151,6 +2239,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func unsupportedMapping() throws {
         let sample = HKQuantitySample(
             type: HKQuantityType(.nikeFuel),
@@ -2162,6 +2251,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func collectionSampleToResourceProxy() throws {
         func makeSample(numSteps: Int, date: DateComponents) throws -> HKQuantitySample {
             let date = try #require(Calendar.current.date(from: date))
@@ -2188,6 +2278,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func collectionSampleToResourceProxyWithUnsupportedSample() throws {
         func makeSample(numSteps: Int, date: DateComponents) throws -> HKQuantitySample {
             let date = try #require(Calendar.current.date(from: date))
@@ -2218,6 +2309,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func absoluteTimeRangeStoredInExtension() throws {
         var cal = Calendar(identifier: .gregorian)
         cal.timeZone = .gmt
@@ -2254,6 +2346,7 @@ struct HKQuantitySampleTests {
     }
     
     @Test
+    @available(iOS 17.0, *)
     func sampleSourceInfo() throws {
         var cal = Calendar(identifier: .gregorian)
         cal.timeZone = .gmt
@@ -2297,6 +2390,7 @@ struct HKQuantitySampleTests {
     
     
     @Test
+    @available(iOS 17.0, *)
     func sampleMetadataExtension() throws {
         var cal = Calendar(identifier: .gregorian)
         cal.timeZone = .gmt
@@ -2344,6 +2438,16 @@ struct HKQuantitySampleTests {
 
 // MARK: Utils
 
+private extension URL {
+    func appendingCompat(component: String, isDirectory: Bool = false) -> URL {
+        if #available(iOS 16.0, *) {
+            return appending(component: component, directoryHint: isDirectory ? .isDirectory : .notDirectory)
+        } else {
+            return appendingPathComponent(component, isDirectory: isDirectory)
+        }
+    }
+}
+
 func checkProperty(
     in parentExtension: Extension,
     _ path: some Collection<String>,
@@ -2354,7 +2458,7 @@ func checkProperty(
         Issue.record("Empty path")
         return
     }
-    let url = try #require(parentExtension.url.value).url.appending(component: name).asFHIRURIPrimitive()
+    let url = try #require(parentExtension.url.value).url.appendingCompat(component: name).asFHIRURIPrimitive()
     guard let ext = parentExtension.extension?.first(where: { $0.url == url }) else {
         if expectedValue != nil {
             Issue.record("Unable to find extension for \(try #require(url.value?.url).absoluteString)")

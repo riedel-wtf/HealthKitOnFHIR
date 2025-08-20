@@ -43,6 +43,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
         )
     }
     
+    @available(iOS 17.0, *)
     func createObservationFrom(
         type quantityType: HKQuantityType,
         quantity: HKQuantity,
@@ -62,6 +63,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests specifying the pacific standard time zone (-08:00) in metadata with a different start and end date (results in a FHIR `Period`)
     @Test
+    @available(iOS 17.0, *)
     func pstTimeZonePeriod() throws {
         let timeZone = "America/Los_Angeles"
         let (startDate, endDate) = try createDatesFor(timeZone: timeZone)
@@ -85,6 +87,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
 
     /// Tests specifying the pacific standard time zone (-8:00) in metadata with the same start and end date (results in a FHIR `DateTime`)
     @Test
+    @available(iOS 17.0, *)
     func pstTimeZoneDateTime() throws {
         let timeZone = "America/Los_Angeles"
         let (startDate, _) = try createDatesFor(timeZone: timeZone)
@@ -107,6 +110,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests specifying the pacific daylight time zone (-7:00) in metadata with a different start and end date (results in a FHIR `Period`)
     @Test
+    @available(iOS 17.0, *)
     func pdtTimeZonePeriod() throws {
         let timeZone = "America/Los_Angeles"
         let (startDate, endDate) = try createDSTDatesFor(timeZone: timeZone)
@@ -133,6 +137,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests specifying the pacific daylight time zone (-7:00) in metadata with the same start and end date  (results in a FHIR `DateTime`)
     @Test
+    @available(iOS 17.0, *)
     func pdtTimeZoneDateTime() throws {
         let timeZone = "America/Los_Angeles"
         let (startDate, _) = try createDSTDatesFor(timeZone: timeZone)
@@ -156,6 +161,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests specifying eastern standard time (-5:00) in metadata with an HKSample that defines a period with a different start and end date (results in a FHIR `Period`)
     @Test
+    @available(iOS 17.0, *)
     func estTimeZonePeriod() throws {
         let timeZone = "America/New_York"
         let (startDate, endDate) = try createDatesFor(timeZone: timeZone)
@@ -179,6 +185,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests specifying eastern standard time (-5:00) in metadata with the same start and end date (results in a FHIR `DateTime`)
     @Test
+    @available(iOS 17.0, *)
     func estTimeZoneDateTime() throws {
         let timeZone = "America/New_York"
         let (startDate, _) = try createDatesFor(timeZone: timeZone)
@@ -201,6 +208,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests specifying indian standard time (+5:30) in metadata with a different start and end date (results in a FHIR `Period`)
     @Test
+    @available(iOS 17.0, *)
     func istTimeZonePeriod() throws {
         let timeZone = "Asia/Calcutta"
         let (startDate, endDate) = try createDatesFor(timeZone: timeZone)
@@ -227,6 +235,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests specifying indian standard time (+5:30) in metadata with the same start and end date  (results in a FHIR `DateTime`)
     @Test
+    @available(iOS 17.0, *)
     func istTimeZoneDateTime() throws {
         let timeZone = "Asia/Calcutta"
         let (startDate, _) = try createDatesFor(timeZone: timeZone)
@@ -251,6 +260,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests that the current time zone is added if a time zone is not specified in metadata with a different start and end date (results in a FHIR `Period`)
     @Test
+    @available(iOS 17.0, *)
     func defaultTimeZonePeriod() throws {
         let startDate: Date = try {
             let dateComponents = DateComponents(year: 2024, month: 12, day: 1, hour: 9, minute: 00, second: 0)
@@ -292,6 +302,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests that the current time zone is added if a time zone is not specified in metadata with the same start and end date  (results in a FHIR `DateTime`)
     @Test
+    @available(iOS 17.0, *)
     func defaultTimeZoneDateTime() throws {
         let startDate: Date = try {
             let dateComponents = DateComponents(year: 2024, month: 12, day: 1, hour: 9, minute: 00, second: 0)
@@ -327,6 +338,7 @@ struct TimeZoneTests { // swiftlint:disable:this type_body_length
     
     /// Tests creating a `Period` instance using different time zones for start and end date.
     @Test
+    @available(iOS 17.0, *)
     func multiTimeZonePeriod() throws {
         let timeZoneLA = try #require(TimeZone(identifier: "America/Los_Angeles"))
         let timeZoneDE = try #require(TimeZone(identifier: "Europe/Berlin"))

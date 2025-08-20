@@ -11,6 +11,7 @@ import ModelsR4
 
 
 extension HKCategorySample: FHIRObservationBuildable {
+    @available(iOS 16.0, *)
     func build(_ observation: Observation, mapping: HKSampleMapping) throws {
         guard let mapping = mapping.categorySampleMapping[self.categoryType] else {
             throw HealthKitOnFHIRError.notSupported
@@ -102,6 +103,7 @@ extension HKCategoryType {
     /// The category type's associated (FHIR-compatible) Category Value Type.
     ///
     /// - throws: if the category type is unknown to HealthKitOnFHIR.
+    @available(iOS 16.0, *)
     var associatedDataInfo: AssociatedDataInfo {
         get throws {
             try HKCategoryTypeIdentifier(rawValue: self.identifier).associatedDataInfo
@@ -110,6 +112,7 @@ extension HKCategoryType {
 }
 
 
+@available(iOS 16.0, *)
 extension HKCategoryTypeIdentifier {
     /// The category type's associated (FHIR-compatible) Category Value Type.
     ///

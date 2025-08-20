@@ -16,7 +16,7 @@ let package = Package(
     name: "HealthKitOnFHIR",
     defaultLocalization: "en",
     platforms: [
-        .iOS(.v17),
+        .iOS(.v15),
         .macOS(.v14),
         .watchOS(.v10)
     ],

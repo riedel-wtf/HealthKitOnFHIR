@@ -11,6 +11,7 @@ import ModelsR4
 
 
 /// A Type that can be used to build up a FHIR `Observation`.
+@available(iOS 16.0, *)
 protocol FHIRObservationBuildable {
     func build(_ observation: Observation, mapping: HKSampleMapping) throws
 }

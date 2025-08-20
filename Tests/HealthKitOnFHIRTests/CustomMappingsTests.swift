@@ -15,6 +15,7 @@ import Testing
 @MainActor // to work around https://github.com/apple/FHIRModels/issues/36
 struct CustomMappingsTests {
     @Test
+    @available(iOS 17.0, *)
     func customMappings() throws {
         // swiftlint:disable:previous function_body_length
         // We disable the function body length as this is a test case

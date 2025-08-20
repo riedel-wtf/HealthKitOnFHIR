@@ -21,8 +21,10 @@ extension FHIRExtensionUrls {
 }
 
 
+@available(iOS 16.0, *)
 extension FHIRExtensionBuilderProtocol where Self == FHIRExtensionBuilder<HKObject> {
     /// A FHIR Extension Builder that writes encoded metadata of a HealthKit sample into a FHIR `Observation` created from the sample.
+    @available(iOS 17.0, *)
     public static var metadata: FHIRExtensionBuilder<HKObject> {
         .init { (object: HKObject, observation) in // swiftlint:disable:this closure_body_length
             guard let metadata = object.metadata, !metadata.isEmpty else {
@@ -438,6 +440,7 @@ extension HKQuantitySampleMapping {
         )
     )
     
+    @available(iOS 17.0, *)
     fileprivate static let maximumLightIntensity = HKQuantitySampleMapping(
         codings: [
             MappedCode(

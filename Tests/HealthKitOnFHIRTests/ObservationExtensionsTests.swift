@@ -230,6 +230,7 @@ struct ObservationExtensionsTests {
     
     
     @Test
+    @available(iOS 17.0, *)
     func voidExtensionBuilder() throws {
         nonisolated(unsafe) let url = try #require("https://bdh.stanford.edu/fhir/defs/timeZone".asFHIRURIPrimitive())
         let timeZone = try #require(TimeZone(identifier: "Europe/Berlin"))

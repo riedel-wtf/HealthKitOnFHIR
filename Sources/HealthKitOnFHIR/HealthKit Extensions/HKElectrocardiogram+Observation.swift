@@ -56,6 +56,7 @@ extension HKElectrocardiogram.SymptomsStatus: FHIRCompatibleHKCategoryValueType 
 }
 
 
+@available(iOS 17.0, *)
 extension HKElectrocardiogram {
     /// The `Symptoms` contain related `HKCategoryType` instances coded as `HKCategoryValueSeverity` enums related to an `HKElectrocardiogram`.
     public typealias Symptoms = [HKCategoryType: HKCategoryValueSeverity]
@@ -95,6 +96,7 @@ extension HKElectrocardiogram {
 }
 
 
+@available(iOS 17.0, *)
 extension HKElectrocardiogram: FHIRObservationBuildable {
     func build(_ observation: Observation, mapping: HKSampleMapping) throws {
         let mapping = mapping.electrocardiogramMapping

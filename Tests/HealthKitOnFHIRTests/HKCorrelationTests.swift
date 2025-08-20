@@ -29,6 +29,7 @@ struct HKCorrelationTests {
     }
 
     @Test
+    @available(iOS 17.0, *)
     func bloodPressureCorrelation() throws {
         let systolicBloodPressure = HKQuantitySample(
             type: HKQuantityType(.bloodPressureSystolic),
@@ -77,6 +78,7 @@ struct HKCorrelationTests {
     }
 
     @Test(.disabled())
+    @available(iOS 17.0, *)
     func unsupportedCorrelation() throws {
         // Food correlations are not currently supported
         let vitaminC = HKQuantitySample(

@@ -10,6 +10,7 @@ import HealthKit
 import ModelsR4
 
 
+@available(iOS 17.0, *)
 extension HKSample {
     /// A `ResourceProxy` containing an FHIR  `Observation` based on the concrete subclass of `HKSample`.
     ///
@@ -65,6 +66,7 @@ extension HKSample {
 }
 
 
+@available(iOS 17.0, *)
 extension Sequence where Element: HKSample {
     /// Produces an Array of FHIR `ResourceProxies`.
     ///

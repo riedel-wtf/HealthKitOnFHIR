@@ -15,6 +15,7 @@ import Testing
 @Suite
 @MainActor // to work around https://github.com/apple/FHIRModels/issues/36
 struct HKWorkoutTests {
+    @available(iOS 16.0, *)
     static let supportedWorkoutActivityTypes: [HKWorkoutActivityType] = [
         .americanFootball,
         .archery,
@@ -134,6 +135,7 @@ struct HKWorkoutTests {
     
     
     @Test
+    @available(iOS 17.0, *)
     func hkWorkoutToObservation() throws {
         // The HKWorkout initializers are deprecated as of iOS 17 in favor of using `HKWorkoutBuilder`, but there
         // is currently no mechanism to use `HKWorkoutBuilder` inside unit tests without an authenticated

@@ -42,6 +42,7 @@ extension Decimal {
 }
 
 
+@available(iOS 16.0, *)
 extension FHIRPrimitive where PrimitiveType == FHIRURI {
     /// Creates a new `FHIRPrimitive<FHIRURI>`, by appending the specified component.
     public func appending(component: some StringProtocol) -> Self {
